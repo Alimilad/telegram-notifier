@@ -1,0 +1,7 @@
+name = "telegram-notifier"
+compatibility_date = "2024-05-01"
+
+main = "src/index.js"
+
+[build]
+command = "npm install"
